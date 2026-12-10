@@ -1,0 +1,11 @@
+[functions.login-by-username]
+verify_jwt = false
+
+[functions.finish-game]
+verify_jwt = true
+
+[functions.play-move]
+verify_jwt = true
+
+[functions.matchmake]
+verify_jwt = true
